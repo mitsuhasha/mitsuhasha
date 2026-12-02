@@ -1,18 +1,18 @@
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=170&section=header&text=mitsuhasha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=3D%20Modeling%20%E2%80%A2%20Roblox%20%E2%80%A2%20AI%20Skills&descAlignY=62&descSize=16"
-    alt="mitsuhaasha header banner — 3D Modeling, Roblox, and AI Skills"
+    alt="mitsuhasha header banner — 3D Modeling, Roblox, and AI Skills"
     width="100%"
   />
 </p>
 
 <p align="center">
-  <strong>mitsuhasha</strong> (she/her),Part-time Roblox 3D modeler and AI skill builder.<br />
+  <strong>mitsuhasha</strong> (she/her) — Part-time Roblox 3D modeler and AI skill builder.<br />
   Making 3D assets and avatars, plus custom skills for Claude, Antigravity, and Codex.
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/1085446256593207296">
+  <a href="https://discord.com/users/YOUR_DISCORD_ID">
     <img
       src="https://img.shields.io/badge/Discord-yourhandle-5865F2?style=flat-square&logo=discord&logoColor=white"
       alt="Contact mitsuhasha on Discord"
@@ -49,7 +49,7 @@ focus:
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=mitsuhasha&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="mitsuhaasha GitHub statistics"
+    alt="mitsuhasha GitHub statistics"
     height="165"
   />
   <img
